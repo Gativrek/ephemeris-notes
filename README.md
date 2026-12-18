@@ -4,7 +4,7 @@ A desktop note app for a library of plain Markdown notes: LaTeX math, wikilinks 
 
 Notes stay plain Markdown files in a folder you choose. The same folder opens in Obsidian at any time with nothing lost.
 
-**Status:** 1.0. The Windows installer is on the [Releases](https://github.com/Gativrek/ephemeris-notes/releases) page; the tests run on Windows, macOS and Linux.
+**Status:** stable. The latest Windows installer is on the [Releases](https://github.com/Gativrek/ephemeris-notes/releases) page, and what changed in each version is in the [changelog](CHANGELOG.md); the tests run on Windows, macOS and Linux.
 
 ## Features
 
